@@ -127,6 +127,7 @@ summary.rdd_reg_np <- function(object, digits = max(3, getOption("digits") - 3),
     
     ## Extend the rdd_reg_no output with new computaations:
     
+    object$coefficients <- object$coefMat
     object$r.squared <- r.squared
     object$res_quant <- res_quant
     object$n_obs <- list(n_left = n_left, n_right = n_right, total = n_left + n_right)
